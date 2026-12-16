@@ -26,6 +26,8 @@ O código-fonte não fica aqui.
 
 ## Regras
 
+- A página mostra a versão do **título** da release (a do cliente, ex.: `TNK Mobile 1.0`), não a da tag (numeração interna).
+
 - Uma release = um `.apk`. A mais recente (não rascunho / não pré-release) é a que a página mostra.
 - As notas da release (linhas com `-`) aparecem em "Novidades desta versão".
 - Não publique aqui `appsettings.json` nem nada com senha.
