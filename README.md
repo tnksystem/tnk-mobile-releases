@@ -24,6 +24,18 @@ O código-fonte não fica aqui.
    - novidade 2"
    ```
 
+## Instalador do servidor
+
+A seção "Servidor da loja" da página pega sozinha a release `servidor-vX.Y.Z` de maior
+versão que tenha um `.exe` (pula rascunho, pré-release e título com "piloto"):
+
+```bash
+gh release create servidor-vX.Y.Z TNK-Mobile-Instalacao-X.Y.Z.exe -R tnksystem/tnk-mobile-releases \
+  --latest=false --title "TNK Mobile Servidor X.Y.Z" --notes "Instalador do servidor (Windows)."
+```
+
+Sem `--latest=false` o botão do aplicativo deixa de achar o APK.
+
 ## Regras
 
 - A página mostra a versão do **título** da release (a do cliente, ex.: `TNK Mobile 1.0`), não a da tag (numeração interna).
